@@ -1,9 +1,21 @@
+<<<<<<< HEAD
 # Logs
 logs
+=======
+# node modules (very important)
+node_modules/
+
+# environment variables (secrets)
+.env
+
+# logs
+logs/
+>>>>>>> 1a3b881d4170fefcd7d40d3bb48fff25b6f2a30e
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+<<<<<<< HEAD
 pnpm-debug.log*
 lerna-debug.log*
 
@@ -22,3 +34,30 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+=======
+
+# build files
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor files
+.vscode/
+.idea/
+
+# temporary files
+tmp/
+temp/
+
+# coverage folder (testing)
+coverage/
+
+# uploads (if storing images/files)
+uploads/
+
+# cache
+.cache/
+>>>>>>> 1a3b881d4170fefcd7d40d3bb48fff25b6f2a30e
