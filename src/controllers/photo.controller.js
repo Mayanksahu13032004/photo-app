@@ -49,6 +49,15 @@ export const getPhotos = asyncHandler(async (req, res) => {
 });
 
 
+export const getMyPhotos = asyncHandler(async (req, res) => {
+  const photos = await Photo.find({ user: req.user.id }).sort({
+    createdAt: -1,
+  });
+
+  res.json(photos);
+});
+
+
 // 🔍 Get Single Photo
 export const getPhotoById = asyncHandler(async (req, res) => {
   const photo = await Photo.findById(req.params.id);
